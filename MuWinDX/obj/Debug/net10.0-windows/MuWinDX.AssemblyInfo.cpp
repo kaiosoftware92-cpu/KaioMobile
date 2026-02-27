@@ -1,0 +1,2 @@
+﻿#include "MuWinDX.AssemblyInfo.h"
+

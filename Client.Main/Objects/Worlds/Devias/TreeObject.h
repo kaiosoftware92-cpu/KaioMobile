@@ -1,0 +1,17 @@
+﻿#pragma once
+
+#include "../../Client.Main.Objects.ModelObject.h"
+#include "stringhelper.h"
+
+using namespace Client::Main::Content;
+
+namespace Client::Main::Objects::Worlds::Devias
+{
+	class TreeObject : public ModelObject
+	{
+	public:
+//C# TO C++ CONVERTER TODO TASK: There is no equivalent in C++ to the 'async' keyword:
+//ORIGINAL LINE: public override async Task Load()
+		Task *Load() override;
+	};
+}

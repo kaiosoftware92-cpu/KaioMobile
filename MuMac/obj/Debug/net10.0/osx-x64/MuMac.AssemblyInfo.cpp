@@ -1,0 +1,2 @@
+﻿#include "MuMac.AssemblyInfo.h"
+
